@@ -1,6 +1,6 @@
 bot:
   automerge: true
-  inspection: update-all
+  inspection: update
 github:
   branch_name: main
   tooling_branch_name: main
